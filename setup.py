@@ -20,7 +20,7 @@ setup(
 		'pandas==2.2.3',
 		'python-dotenv==1.0.1',
 		'realestate-data==0.1.0',
-		'requests==2.32.3',
+		'requests==2.32.4',
 	],
 	setup_requires=['pytest_runner'],
 	python_requires='>=3.12',

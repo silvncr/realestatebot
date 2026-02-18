@@ -17,7 +17,7 @@ setup(
 	package_data={},
 	install_requires=[
 		'alive-progress==3.2.0',
-		'pandas==2.2.3',
+		'pandas==3.0.1',
 		'python-dotenv==1.0.1',
 		'realestate-data==0.1.0',
 		'requests==2.32.3',
